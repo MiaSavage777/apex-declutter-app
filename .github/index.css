@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --powder: oklch(28% 0.015 20);
+    --powder-light: oklch(19% 0.012 20);
+    --paper: oklch(16% 0.008 20);
+    --ink: oklch(66% 0.2 22);
+    --navy: oklch(94% 0.006 20);
+    --teal: oklch(66% 0.2 22);
+    --teal-dark: oklch(72% 0.16 22);
+    --muted: oklch(70% 0.015 20);
+    --line: oklch(30% 0.015 20);
+    --danger: oklch(55% 0.21 22);
+    --background: 197 39% 94%;
+    --foreground: 256 37% 24%;
+    --card: 0 0% 100%;
+    --card-foreground: 256 37% 24%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 256 37% 24%;
+    --primary: 218 100% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 197 39% 90%;
+    --secondary-foreground: 256 37% 24%;
+    --muted-foreground: 215 20% 35%;
+    --border: 200 25% 85%;
+    --input: 200 25% 85%;
+    --ring: 178 100% 31%;
+    --radius: 1.25rem;
+  }
+
+  * { box-sizing: border-box; }
+  html { background: var(--powder-light); scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100dvh;
+    background: var(--powder-light);
+    color: var(--navy);
+    font-family: 'Figtree Variable', sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  button, input, select { font: inherit; }
+  button { cursor: pointer; }
+  button:disabled { cursor: wait; opacity: .6; }
+  img { display: block; max-width: 100%; }
+  ::selection { background: oklch(66% 0.2 22 / .35); }
+  :focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
